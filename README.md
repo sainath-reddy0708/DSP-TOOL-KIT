@@ -26,14 +26,28 @@ analyze, transform, and process discrete-time signals.
 
 ## Repository Structure
 DSP-Toolkit/
-- src/          
-- include/     
-- tests/        
-- data/         
-- docs/  
-- README.md     
-- Makefile
-- LICENSE       
+│
+├── src/
+│   ├── main.cpp
+│   ├── algorithm.cpp
+│   └── utilities.cpp
+│
+├── include/
+│   └── project.h
+│
+├── tests/
+│   └── test.cpp
+│
+├── data/
+│   ├── sample_input.txt
+│   └── sample_output.txt
+│
+├── docs/
+│   └── working_principle.md
+│
+├── README.md
+├── Makefile
+└── LICENSE
 
 ## Compilation
 
